@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #5c94fc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.game {
+  width: 800px;
+  height: 400px;
+  background: linear-gradient(to top, #63c74d 20%, #5c94fc 20%);
+  border: 2px solid #000;
+  position: relative;
+  overflow: hidden;
+}
+
+.mario {
+  position: absolute;
+  bottom: 20px;
+  left: 50px;
+  width: 50px;
+}
+
+.obstacle {
+  position: absolute;
+  bottom: 20px;
+  right: -50px;
+  width: 50px;
+  height: 50px;
+  background: brown;
+  animation: moveObstacle 2s linear infinite;
+}
+
+@keyframes moveObstacle {
+  from { right: -50px; }
+  to { right: 100%; }
+}
+
+.jump {
+  animation: jump 0.6s ease-out;
+}
+
+@keyframes jump {
+  0% { bottom: 20px; }
+  50% { bottom: 120px; }
+  100% { bottom: 20px; }
+}
